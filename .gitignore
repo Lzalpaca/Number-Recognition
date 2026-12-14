@@ -1,0 +1,90 @@
+# ============================================
+# Build output
+# ============================================
+/bin/*
+!/bin/.gitkeep
+/build/*
+!/build/.gitkeep
+/debug/*
+!/debug/.gitkeep
+/lib/*
+!/lib/.gitkeep
+
+# ============================================
+# Local datasets and generated model files
+# ============================================
+/data/augmented/
+/data/MNIST/
+/data/recorded/*
+!/data/recorded/.gitkeep
+/src/train_export/data/
+/bin/model.bin
+/m.bat
+
+# ============================================
+# IDE / Editor
+# ============================================
+.vs/
+.vscode/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.suo
+*.user
+*.opendb
+*.db
+*.db-shm
+*.db-wal
+*.wsuo
+ipch/
+*.ipch
+
+# ============================================
+# CMake generated
+# ============================================
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+*.dir/
+
+# ============================================
+# Python
+# ============================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+*.egg
+*.so
+*.whl
+
+# ============================================
+# CUDA
+# ============================================
+*.o
+*.obj
+*.ptx
+*.i
+*.ii
+*.cubin
+*.fatbin
+*.gpu
+
+# Local tool and assistant state
+.claude/
+.codex/
+.agents/
+
+
+# ============================================
+# OS generated
+# ============================================
+.DS_Store
+Thumbs.db
+Desktop.ini
